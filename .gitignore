@@ -1,0 +1,4 @@
+.venv/
+.env
+mecabot.db
+__pycache__/
