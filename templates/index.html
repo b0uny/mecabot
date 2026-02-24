@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MecaBot</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="dot"></div>
+        <div>
+          <div class="title">MecaBot</div>
+          <div class="subtitle">Diagnostic auto (V1)</div>
+        </div>
+      </div>
+      <button id="clearBtn" class="btn ghost" title="Effacer la conversation">Effacer</button>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>Contexte véhicule</h2>
+
+        <div class="grid">
+          <label>
+            Marque
+            <input id="make" placeholder="Peugeot">
+          </label>
+          <label>
+            Modèle
+            <input id="model" placeholder="206">
+          </label>
+          <label>
+            Année
+            <input id="year" type="number" placeholder="2004">
+          </label>
+          <label>
+            Moteur
+            <input id="engine" placeholder="1.6 16v TU5JP4">
+          </label>
+          <label>
+            Kilométrage
+            <input id="mileage" type="number" placeholder="182000">
+          </label>
+          <label>
+            Codes défaut (séparés par virgule)
+            <input id="dtc" placeholder="P0171, P0301">
+          </label>
+        </div>
+
+        <div class="hint">
+          Astuce: si tu n’as pas toutes les infos, laisse vide. Le bot te les demandera.
+        </div>
+      </section>
+
+      <section class="chat">
+        <div id="chatLog" class="chatLog"></div>
+
+        <form id="chatForm" class="composer">
+          <textarea id="message" rows="2" placeholder="Décris le problème (symptômes, quand ça arrive, à froid/chaud, etc.)"></textarea>
+          <button id="sendBtn" class="btn" type="submit">Envoyer</button>
+        </form>
+
+        <div class="footerNote">
+          ⚠️ Diagnostic à distance. Pour tout ce qui touche aux freins/airbags/levage: prudence.
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
